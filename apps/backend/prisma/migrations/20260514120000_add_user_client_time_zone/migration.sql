@@ -1,0 +1,5 @@
+ALTER TABLE "User"
+ADD COLUMN "timeZone" TEXT NOT NULL DEFAULT 'Europe/Kyiv';
+
+ALTER TABLE "Client"
+ADD COLUMN "timeZone" TEXT NOT NULL DEFAULT 'Europe/Kyiv';

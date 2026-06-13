@@ -1,0 +1,5 @@
+export const APP_ACCESS_REMINDER_CRON_NAME = "app-access-trial-reminder";
+export const APP_ACCESS_REMINDER_DEFAULT_CRON = "0 0 9 * * *";
+export const APP_ACCESS_REMINDER_DEFAULT_TIME_ZONE = "Europe/Kyiv";
+export const APP_ACCESS_REQUIRED_ERROR_CODE = "APP_ACCESS_REQUIRED";
+export const APP_ACCESS_PAYMENT_REQUIRED_STATUS = 402;

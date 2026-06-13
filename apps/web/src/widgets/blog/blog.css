@@ -1,0 +1,66 @@
+@reference "../../shared/ui/styles/globals.css";
+
+.blog-eyebrow {
+  @apply inline-flex items-center gap-2 text-[0.7rem] font-bold uppercase text-text-secondary;
+}
+
+.blog-eyebrow::before {
+  content: "";
+  @apply inline-block h-px w-7 bg-current opacity-40;
+}
+
+.blog-headline {
+  @apply font-semibold leading-[1.02] text-primary;
+}
+
+.blog-grain {
+  @apply pointer-events-none absolute inset-0 bg-[radial-gradient(rgba(20,20,20,0.05)_1px,transparent_1px)] opacity-[0.45] mix-blend-multiply bg-size-[4px_4px];
+}
+
+.blog-divider-rule {
+  @apply h-px bg-[linear-gradient(to_right,transparent_0%,color-mix(in_oklab,var(--primary)_18%,transparent)_12%,color-mix(in_oklab,var(--primary)_18%,transparent)_88%,transparent_100%)];
+}
+
+.blog-arrow-link {
+  @apply inline-flex items-center gap-2 text-[0.9rem] font-semibold text-primary;
+}
+
+.blog-arrow-link span:last-child {
+  @apply inline-block transition-transform duration-280 ease-[cubic-bezier(0.05,0.7,0.1,1)];
+}
+
+.blog-arrow-link:hover span:last-child {
+  @apply translate-x-1;
+}
+
+.blog-pill {
+  @apply inline-flex cursor-pointer items-center gap-[0.4rem] rounded-full border border-transparent bg-background-secondary px-[0.9rem] py-[0.4rem] text-[0.75rem] font-semibold text-text-secondary transition-all duration-200 [corner-shape:superellipse(1.125)];
+}
+
+.blog-pill:hover {
+  @apply bg-background-secondary-hover text-primary;
+}
+
+.blog-pill[data-active="true"] {
+  @apply bg-primary text-primary-foreground;
+}
+
+.blog-meta {
+  @apply inline-flex items-center gap-[0.65rem] text-[0.8rem] font-medium text-text-secondary;
+}
+
+.blog-meta-dot {
+  @apply size-[3px] rounded-full bg-current opacity-50;
+}
+
+.blog-author-avatar {
+  @apply size-10 shrink-0 rounded-full border border-[color-mix(in_oklab,var(--primary)_10%,transparent)] bg-background-secondary;
+}
+
+.blog-author-avatar--lg {
+  @apply size-12;
+}
+
+.blog-cta-strip {
+  @apply relative overflow-hidden rounded-4xl border border-[color-mix(in_oklab,var(--primary)_8%,transparent)] bg-[linear-gradient(140deg,color-mix(in_oklab,var(--accent)_18%,var(--background))_0%,color-mix(in_oklab,var(--accent)_6%,var(--background))_60%,var(--background)_100%)] px-8 py-20 [corner-shape:superellipse(1.25)];
+}

@@ -1,0 +1,32 @@
+model Client {
+  id          Int      @id @default(autoincrement())
+  userId      Int
+  clientIdentityId Int?
+  publicToken String   @unique
+  publicAccessCode String
+  avatar      String?
+  name        String
+  email       String?
+  language    Language @default(uk)
+  timeZone    String   @default("Europe/Kyiv")
+  note        String?
+  publicNote  String?
+  telegram    String?
+  instagram   String?
+  whatsapp    String?
+  links       Json     @default("[]")
+  archivedAt  DateTime?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  user             User                @relation(fields: [userId], references: [id], onDelete: Cascade)
+  clientIdentity   ClientIdentity?     @relation(fields: [clientIdentityId], references: [id], onDelete: SetNull)
+  groupMemberships ClientGroupMember[]
+  notifications    Notification[]
+  clientOfferings  ClientOffering[]
+  vocabularyProgress VocabularyCardProgress[]
+
+  @@index([userId])
+  @@index([userId, archivedAt])
+  @@index([clientIdentityId])
+}

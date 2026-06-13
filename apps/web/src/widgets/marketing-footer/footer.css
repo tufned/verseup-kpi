@@ -1,0 +1,16 @@
+.links-title {
+  margin-bottom: 10px;
+  font-size: 0.875rem;
+  color: var(--text-tertiary);
+}
+
+.link-item {
+  color: var(--text-secondary);
+  transition: all 0.3s ease;
+  font-size: 0.875rem;
+  font-weight: 500;
+  &:hover {
+    color: var(--text-primary);
+    opacity: 1;
+  }
+}

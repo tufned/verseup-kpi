@@ -1,0 +1,2 @@
+ALTER TABLE "User"
+ADD COLUMN "setupChecklist" JSONB NOT NULL DEFAULT '{}';

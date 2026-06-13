@@ -1,0 +1,10 @@
+model ClientIdentity {
+  id          Int      @id @default(autoincrement())
+  googleSub   String   @unique
+  email       String
+  displayName String?
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  clients Client[]
+}

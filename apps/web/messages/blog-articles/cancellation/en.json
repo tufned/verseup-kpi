@@ -1,0 +1,73 @@
+{
+  "title": "A cancellation policy that holds — without the awkward conversation",
+  "excerpt": "Every solo tutor has a cancellation rule. Almost none of them enforce it. Here is the gap between the policy you wrote and the policy you live by — and how to close it.",
+  "description": "How to design and enforce a tutor cancellation policy that protects your income without forcing a difficult conversation with the client.",
+  "keywords": [
+    "tutor cancellation policy",
+    "language tutor late cancellation",
+    "tutor business policy",
+    "no-show fee tutor"
+  ],
+  "body": [
+    {
+      "type": "lead",
+      "text": "There is the policy on your About page. And there is the policy that actually plays out at 8:47am, when a long-time client texts that something came up. The second one is the only one that matters."
+    },
+    {
+      "type": "h2",
+      "text": "Why most policies quietly fail"
+    },
+    {
+      "type": "p",
+      "text": "Cancellation policies fail for one of three reasons, and it is rarely the policy itself. Either the rule was never communicated up-front, the enforcement requires a real-time decision under social pressure, or there is no clean mechanism to actually take the fee. Each one nudges a tutor toward letting it slide. Letting it slide once is fine. Letting it slide habitually is how a sustainable rate quietly becomes an unsustainable one."
+    },
+    {
+      "type": "h2",
+      "text": "Make the policy transparent by design"
+    },
+    {
+      "type": "p",
+      "text": "A cancellation policy works best when it appears three times: in the welcome message, on the booking confirmation, and on every reminder that goes out before the appointment. Not as a warning. As a fact. The goal is for the client to never feel surprised by it — surprise is what creates the conversation you don't want to have."
+    },
+    {
+      "type": "callout",
+      "text": "Cancellations more than 12 hours before the appointment are free. Within 12 hours, the appointment is charged in full. This applies to all clients, every time."
+    },
+    {
+      "type": "h2",
+      "text": "Take yourself out of the enforcement loop"
+    },
+    {
+      "type": "p",
+      "text": "The mistake is treating each cancellation as a fresh decision. It isn't. The decision was made the day you wrote the policy. Everything after is just bookkeeping. The cleanest fix is to let the system charge automatically and notify the client — so the rule does the work, and you stay the teacher."
+    },
+    {
+      "type": "quote",
+      "text": "If you have to make the call every time, you have not built a policy. You have built a recurring negotiation."
+    },
+    {
+      "type": "h2",
+      "text": "Build in one human exception"
+    },
+    {
+      "type": "p",
+      "text": "Strict enforcement is not the same as cold enforcement. A small clause — “one waived late cancellation per client per year, no questions asked” — gives you a way to be generous on purpose, instead of generous out of guilt. Generosity by design holds the relationship without undermining the rules."
+    },
+    {
+      "type": "h2",
+      "text": "What to expect when you start enforcing it"
+    },
+    {
+      "type": "ul",
+      "items": [
+        "The first month: a few raised eyebrows from long-time clients who tested the old leniency.",
+        "The second month: the cancellation rate drops, because clients start checking the calendar before they reschedule.",
+        "The third month: you stop running scenarios in your head about whether to charge — which is the actual win."
+      ]
+    },
+    {
+      "type": "p",
+      "text": "A good policy is the one you forget about. It hums in the background, protects your time, and never requires a Sunday-night message that begins, “so about Wednesday's appointment…”"
+    }
+  ]
+}

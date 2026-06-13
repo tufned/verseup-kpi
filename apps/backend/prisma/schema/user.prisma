@@ -1,0 +1,42 @@
+model User {
+  id                      Int          @id @default(autoincrement())
+  email                   String       @unique
+  googleSub               String?      @unique
+  language                Language     @default(uk)
+  currency                String       @default("UAH")
+  timeZone                String       @default("Europe/Kyiv")
+  bio                     String?
+  displayName             String
+  avatarUrl               String?
+  publicSlug              String       @unique
+  isPublicProfileEnabled  Boolean      @default(true)
+  telegram                String?
+  instagram               String?
+  whatsapp                String?
+  threads                 String?
+  tiktok                  String?
+  onboardingReferralSource String?
+  paymentInstructions     String?
+  cancellationPolicyHours Int?
+  workingHours            Json         @default("[]")
+  workingHourOverrides    Json         @default("[]")
+  clientRescheduleNoticeHours Int?         @default(4)
+  appointmentGapMinutes   Int          @default(10)
+  authProvider            AuthProvider @default(google)
+  onboardingCompleted     Boolean      @default(false)
+  setupChecklist          Json         @default("{}")
+  createdAt               DateTime     @default(now())
+  updatedAt               DateTime     @updatedAt
+
+  sessions      Session[]
+  offerings     Offering[]
+  appointments  Appointment[]
+  appointmentSeries AppointmentSeries[]
+  clients       Client[]
+  clientGroups  ClientGroup[]
+  staff         Staff[]
+  notifications Notification[]
+  testimonials  Testimonial[]
+  appAccess     AppAccess?
+  vocabularySets VocabularySet[]
+}

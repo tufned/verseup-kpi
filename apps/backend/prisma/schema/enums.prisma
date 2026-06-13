@@ -1,0 +1,92 @@
+enum AuthProvider {
+  google
+}
+
+enum Language {
+  uk
+  en
+}
+
+enum UserAppAccessStatus {
+  trialing
+  payment_required
+  pending_manual_review
+  active
+}
+
+enum UserAppAccessType {
+  pro
+  teams
+}
+
+enum AppointmentType {
+  individual
+  group
+}
+
+enum AppointmentStatus {
+  scheduled
+  completed
+  cancelled
+  rescheduled
+}
+
+enum OfferingType {
+  individual
+  group
+}
+
+enum OfferingBillingMode {
+  package
+  subscription
+}
+
+enum BalanceTransactionReason {
+  payment_credit
+  appointment_completed
+  late_cancellation
+  late_reschedule
+  subscription_day_elapsed
+  manual_adjustment
+}
+
+enum TransactionStatus {
+  pending
+  succeeded
+  failed
+}
+
+enum PaymentProvider {
+  stripe
+  way4pay
+  manual
+}
+
+enum StaffEarningStatus {
+  accrued
+  paid
+}
+
+enum StaffCompensationMode {
+  percent
+  fixed
+}
+
+enum VocabularyCardStatus {
+  new
+  learning
+  known
+}
+
+enum NotificationType {
+  payment_received
+  payment_confirmation_requested
+  late_cancellation_applied
+  appointment_scheduled_by_client
+  appointment_cancelled_by_client
+  appointment_rescheduled_by_client
+  client_joined_from_public_profile
+  appointment_cancelled_by_user
+  appointment_rescheduled_by_user
+  appointment_upcoming_reminder
+}

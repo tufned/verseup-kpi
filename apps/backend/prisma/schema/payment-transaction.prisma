@@ -1,0 +1,19 @@
+model PaymentTransaction {
+  id                Int               @id @default(autoincrement())
+  clientOfferingId  Int
+  provider          PaymentProvider
+  externalPaymentId String?
+  status            TransactionStatus @default(pending)
+  unitsCount        Int               @map("appointmentsCount")
+  amount            Decimal           @db.Decimal(12, 2)
+  currency          String
+  createdAt         DateTime          @default(now())
+  updatedAt         DateTime          @updatedAt
+
+  clientOffering     ClientOffering      @relation(fields: [clientOfferingId], references: [id], onDelete: Cascade)
+  balanceTransaction BalanceTransaction?
+  notification       Notification?
+  staffEarning       StaffEarning?
+
+  @@index([clientOfferingId])
+}

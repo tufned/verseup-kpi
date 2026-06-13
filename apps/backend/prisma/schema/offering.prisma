@@ -1,0 +1,27 @@
+model Offering {
+  id                      Int      @id @default(autoincrement())
+  userId                  Int
+  title                   String
+  description             String
+  type                    OfferingType @default(individual)
+  billingMode             OfferingBillingMode @default(package)
+  currency                String   @default("UAH")
+  price                   Float
+  duration                Int?
+  packages                String
+  subscriptionPlans       Json     @default("[]")
+  isActive                Boolean  @default(true)
+  isFeatured              Boolean  @default(false)
+  deletedAt               DateTime?
+  createdAt               DateTime @default(now())
+  updatedAt               DateTime @updatedAt
+
+  user            User             @relation(fields: [userId], references: [id], onDelete: Cascade)
+  appointments    Appointment[]
+  appointmentSeries AppointmentSeries[]
+  clientGroups    ClientGroup[]
+  clientOfferings ClientOffering[]
+  staffRates      StaffOfferingRate[]
+
+  @@index([userId])
+}

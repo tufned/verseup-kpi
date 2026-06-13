@@ -1,0 +1,2 @@
+ALTER TABLE "User"
+ADD COLUMN "workingHours" JSONB NOT NULL DEFAULT '[]';

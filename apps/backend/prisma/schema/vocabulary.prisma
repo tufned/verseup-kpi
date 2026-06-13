@@ -1,0 +1,65 @@
+model VocabularySet {
+  id             Int       @id @default(autoincrement())
+  userId         Int
+  title          String
+  description    String?
+  sourceLanguage String?
+  targetLanguage String?
+  deletedAt      DateTime?
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
+
+  user        User                @relation(fields: [userId], references: [id], onDelete: Cascade)
+  cards       VocabularyCard[]
+  lessonLinks VocabularySetLink[]
+
+  @@index([userId])
+}
+
+model VocabularyCard {
+  id          Int      @id @default(autoincrement())
+  setId       Int
+  term        String
+  definition  String
+  position    Int      @default(0)
+  distractors Json     @default("[]")
+  createdAt   DateTime @default(now())
+  updatedAt   DateTime @updatedAt
+
+  set      VocabularySet            @relation(fields: [setId], references: [id], onDelete: Cascade)
+  progress VocabularyCardProgress[]
+
+  @@index([setId])
+}
+
+model VocabularySetLink {
+  id            Int      @id @default(autoincrement())
+  setId         Int
+  appointmentId Int
+  createdAt     DateTime @default(now())
+
+  set         VocabularySet @relation(fields: [setId], references: [id], onDelete: Cascade)
+  appointment Appointment   @relation(fields: [appointmentId], references: [id], onDelete: Cascade)
+
+  @@unique([setId, appointmentId])
+  @@index([setId])
+  @@index([appointmentId])
+}
+
+model VocabularyCardProgress {
+  id             Int                  @id @default(autoincrement())
+  cardId         Int
+  clientId       Int
+  status         VocabularyCardStatus @default(new)
+  correctCount   Int                  @default(0)
+  lastReviewedAt DateTime?
+  createdAt      DateTime             @default(now())
+  updatedAt      DateTime             @updatedAt
+
+  card   VocabularyCard @relation(fields: [cardId], references: [id], onDelete: Cascade)
+  client Client         @relation(fields: [clientId], references: [id], onDelete: Cascade)
+
+  @@unique([cardId, clientId])
+  @@index([cardId])
+  @@index([clientId])
+}

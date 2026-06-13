@@ -1,0 +1,39 @@
+{
+  "name": "verseup",
+  "private": true,
+  "scripts": {
+    "build": "turbo run build",
+    "build:web": "turbo run build --filter @verseup/web",
+    "build:backend": "turbo run build --filter @verseup/backend",
+    "dev": "turbo run dev",
+    "dev:web": "turbo dev --filter @verseup/core --filter @verseup/backend --filter @verseup/web",
+    "start:backend": "pnpm --filter @verseup/backend start",
+    "test": "turbo run test",
+    "test:web": "turbo run test --filter @verseup/web",
+    "test:related": "turbo run test:related",
+    "lint": "turbo run lint",
+    "format": "turbo run format",
+    "check-types": "turbo run check-types",
+    "prepare": "husky",
+    "prisma:generate": "pnpm --filter @verseup/backend prisma:generate",
+    "prisma:migrate:dev": "pnpm --filter @verseup/backend prisma:migrate:dev",
+    "prisma:migrate:prod": "pnpm --filter @verseup/backend prisma:migrate:prod"
+  },
+  "devDependencies": {
+    "eslint": "^9.15.0",
+    "husky": "^9.1.7",
+    "lint-staged": "^16.2.7",
+    "prettier": "^3.7.4",
+    "turbo": "^2.7.6",
+    "typescript": "5.9.2"
+  },
+  "packageManager": "pnpm@9.0.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "pnpm": {
+    "overrides": {
+      "esbuild": "0.25.12"
+    }
+  }
+}

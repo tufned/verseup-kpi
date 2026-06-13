@@ -1,0 +1,18 @@
+model Session {
+  id                            Int       @id @default(autoincrement())
+  userId                        Int
+  refreshTokenHash              String    @unique
+  previousRefreshTokenHash      String?
+  previousRefreshTokenExpiresAt DateTime?
+  createdAt                     DateTime  @default(now())
+  expiresAt                     DateTime
+  revokedAt                     DateTime?
+  lastUsedAt                    DateTime?
+  ip                            String?
+  userAgent                     String?
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([previousRefreshTokenExpiresAt])
+}

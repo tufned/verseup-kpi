@@ -1,0 +1,29 @@
+export const APP_ACCESS_MS_PER_DAY = 24 * 60 * 60 * 1000;
+
+export const APP_ACCESS_TRIAL_DAYS = 7;
+export const APP_ACCESS_MONTHLY_BILLING_PERIOD_DAYS = 30;
+export const APP_ACCESS_ANNUAL_BILLING_PERIOD_DAYS = 365;
+export const APP_ACCESS_PRO_MONTHLY_PRICE_CENTS = 1_900;
+export const APP_ACCESS_PRO_ANNUAL_MONTHLY_PRICE_CENTS = 1_300;
+export const APP_ACCESS_PRO_ANNUAL_PRICE_CENTS = APP_ACCESS_PRO_ANNUAL_MONTHLY_PRICE_CENTS * 12;
+export const APP_ACCESS_TEAMS_MONTHLY_PRICE_CENTS = 2_900;
+export const APP_ACCESS_TEAMS_ANNUAL_MONTHLY_PRICE_CENTS = 1_900;
+export const APP_ACCESS_TEAMS_ANNUAL_PRICE_CENTS = APP_ACCESS_TEAMS_ANNUAL_MONTHLY_PRICE_CENTS * 12;
+export const APP_ACCESS_PRO_LIFETIME_MONTHLY_PRICE_CENTS = 1_200;
+export const APP_ACCESS_TEAMS_LIFETIME_MONTHLY_PRICE_CENTS = 2_000;
+export const APP_ACCESS_STANDARD_MONTHLY_PRICE_CENTS = APP_ACCESS_PRO_MONTHLY_PRICE_CENTS;
+export const APP_ACCESS_PRO_STAFF_SEAT_LIMIT = 0;
+export const APP_ACCESS_TEAMS_INCLUDED_STAFF_SEATS = 5;
+
+export const APP_ACCESS_OFFER_KEYS = {
+  ProMonthly: "pro_monthly",
+  ProAnnual: "pro_annual",
+  TeamsMonthly: "teams_monthly",
+  TeamsAnnual: "teams_annual",
+  LifetimeDiscount60: "lifetime_discount_60",
+  TeamsLifetimeDiscount60: "teams_lifetime_discount_60"
+} as const;
+
+export type AppAccessOfferKey = (typeof APP_ACCESS_OFFER_KEYS)[keyof typeof APP_ACCESS_OFFER_KEYS];
+
+export const DEFAULT_APP_ACCESS_OFFER_KEY = APP_ACCESS_OFFER_KEYS.ProMonthly;

@@ -1,0 +1,47 @@
+services:
+  postgres:
+    image: postgres:17-alpine
+    container_name: verseup-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: ${DB_USER}
+      POSTGRES_PASSWORD: ${DB_PASSWORD}
+      POSTGRES_DB: ${DB_NAME}
+    ports:
+      - "${DB_PORT}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${DB_USER} -d ${DB_NAME}"]
+      interval: 5s
+      timeout: 5s
+      retries: 5
+
+  ml-service:
+    build:
+      context: ./apps/ml-service
+    container_name: verseup-ml-service
+    restart: unless-stopped
+    environment:
+      SPACY_MODEL: ${SPACY_MODEL:-en_core_web_md}
+      GLOVE_MODEL: ${GLOVE_MODEL:-glove-wiki-gigaword-100}
+      TRANSLATION_PROVIDER: ${TRANSLATION_PROVIDER:-mymemory}
+      MYMEMORY_EMAIL: ${MYMEMORY_EMAIL:-}
+    ports:
+      - "${ML_SERVICE_PORT:-8000}:8000"
+    volumes:
+      # Persist the downloaded GloVe model between restarts.
+      - gensim_data:/root/gensim-data
+    healthcheck:
+      test:
+        [
+          "CMD-SHELL",
+          'python -c "import urllib.request; urllib.request.urlopen(''http://localhost:8000/health'')"',
+        ]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+
+volumes:
+  postgres_data:
+  gensim_data:

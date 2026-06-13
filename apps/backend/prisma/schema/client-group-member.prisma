@@ -1,0 +1,12 @@
+model ClientGroupMember {
+  id        Int      @id @default(autoincrement())
+  groupId   Int
+  clientId  Int
+  createdAt DateTime @default(now())
+
+  group  ClientGroup @relation(fields: [groupId], references: [id], onDelete: Cascade)
+  client Client      @relation(fields: [clientId], references: [id], onDelete: Cascade)
+
+  @@unique([groupId, clientId])
+  @@index([clientId])
+}

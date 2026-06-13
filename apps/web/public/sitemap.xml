@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://verseup.co/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://verseup.co/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://verseup.co/uk" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://verseup.co/" />
+  </url>
+  <url>
+    <loc>https://verseup.co/uk</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://verseup.co/" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://verseup.co/uk" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://verseup.co/" />
+  </url>
+  <url>
+    <loc>https://verseup.co/pricing</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://verseup.co/pricing" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://verseup.co/uk/pricing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://verseup.co/pricing" />
+  </url>
+  <url>
+    <loc>https://verseup.co/uk/pricing</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://verseup.co/pricing" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://verseup.co/uk/pricing" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://verseup.co/pricing" />
+  </url>
+  <url>
+    <loc>https://verseup.co/blog</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://verseup.co/blog" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://verseup.co/uk/blog" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://verseup.co/blog" />
+  </url>
+  <url>
+    <loc>https://verseup.co/uk/blog</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://verseup.co/blog" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://verseup.co/uk/blog" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://verseup.co/blog" />
+  </url>
+  <url>
+    <loc>https://verseup.co/blog/cancellation-policy-without-the-conversation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://verseup.co/blog/cancellation-policy-without-the-conversation" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://verseup.co/uk/blog/cancellation-policy-without-the-conversation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://verseup.co/blog/cancellation-policy-without-the-conversation" />
+  </url>
+  <url>
+    <loc>https://verseup.co/uk/blog/cancellation-policy-without-the-conversation</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://verseup.co/blog/cancellation-policy-without-the-conversation" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://verseup.co/uk/blog/cancellation-policy-without-the-conversation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://verseup.co/blog/cancellation-policy-without-the-conversation" />
+  </url>
+  <url>
+    <loc>https://verseup.co/blog/automation-or-burnout</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://verseup.co/blog/automation-or-burnout" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://verseup.co/uk/blog/automation-or-burnout" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://verseup.co/blog/automation-or-burnout" />
+  </url>
+  <url>
+    <loc>https://verseup.co/uk/blog/automation-or-burnout</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://verseup.co/blog/automation-or-burnout" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://verseup.co/uk/blog/automation-or-burnout" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://verseup.co/blog/automation-or-burnout" />
+  </url>
+  <url>
+    <loc>https://verseup.co/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://verseup.co/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://verseup.co/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://verseup.co/privacy" />
+  </url>
+  <url>
+    <loc>https://verseup.co/uk/privacy</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://verseup.co/privacy" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://verseup.co/uk/privacy" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://verseup.co/privacy" />
+  </url>
+  <url>
+    <loc>https://verseup.co/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://verseup.co/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://verseup.co/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://verseup.co/terms" />
+  </url>
+  <url>
+    <loc>https://verseup.co/uk/terms</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://verseup.co/terms" />
+    <xhtml:link rel="alternate" hreflang="uk" href="https://verseup.co/uk/terms" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://verseup.co/terms" />
+  </url>
+</urlset>

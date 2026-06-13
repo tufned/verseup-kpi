@@ -1,0 +1,17 @@
+model BalanceTransaction {
+  id                   Int                      @id @default(autoincrement())
+  clientOfferingId     Int
+  appointmentId        Int?
+  paymentTransactionId Int?                     @unique
+  reason               BalanceTransactionReason
+  unitsDelta           Int
+  createdAt            DateTime                 @default(now())
+
+  clientOffering     ClientOffering      @relation(fields: [clientOfferingId], references: [id], onDelete: Cascade)
+  appointment        Appointment?        @relation(fields: [appointmentId], references: [id], onDelete: SetNull)
+  paymentTransaction PaymentTransaction? @relation(fields: [paymentTransactionId], references: [id], onDelete: SetNull)
+  notification       Notification?
+
+  @@index([clientOfferingId])
+  @@index([appointmentId])
+}

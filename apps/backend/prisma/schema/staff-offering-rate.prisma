@@ -1,0 +1,16 @@
+model StaffOfferingRate {
+  id         Int                   @id @default(autoincrement())
+  staffId    Int
+  offeringId Int
+  mode       StaffCompensationMode
+  value      Decimal               @db.Decimal(12, 2)
+  createdAt  DateTime              @default(now())
+  updatedAt  DateTime              @updatedAt
+
+  staff    Staff    @relation(fields: [staffId], references: [id], onDelete: Cascade)
+  offering Offering @relation(fields: [offeringId], references: [id], onDelete: Cascade)
+
+  @@unique([staffId, offeringId])
+  @@index([staffId])
+  @@index([offeringId])
+}

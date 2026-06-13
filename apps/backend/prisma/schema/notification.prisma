@@ -1,0 +1,27 @@
+model Notification {
+  id                   Int              @id @default(autoincrement())
+  userId               Int
+  staffId              Int?
+  type                 NotificationType
+  isRead               Boolean          @default(false)
+  readAt               DateTime?
+  clientId             Int?
+  appointmentId        Int?
+  balanceTransactionId Int?             @unique
+  paymentTransactionId Int?             @unique
+  data                 Json             @default("{}")
+  createdAt            DateTime         @default(now())
+
+  user               User                @relation(fields: [userId], references: [id], onDelete: Cascade)
+  staff              Staff?              @relation(fields: [staffId], references: [id], onDelete: SetNull)
+  client             Client?             @relation(fields: [clientId], references: [id], onDelete: SetNull)
+  appointment        Appointment?        @relation(fields: [appointmentId], references: [id], onDelete: SetNull)
+  balanceTransaction BalanceTransaction? @relation(fields: [balanceTransactionId], references: [id], onDelete: SetNull)
+  paymentTransaction PaymentTransaction? @relation(fields: [paymentTransactionId], references: [id], onDelete: SetNull)
+
+  @@index([userId])
+  @@index([staffId])
+  @@index([clientId])
+  @@index([appointmentId])
+  @@index([readAt])
+}
